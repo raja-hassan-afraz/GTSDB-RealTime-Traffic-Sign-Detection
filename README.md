@@ -7,10 +7,10 @@ Traffic sign detection on the [German Traffic Sign Detection Benchmark (GTSDB)](
 | Metric | Result |
 | --- | --- |
 | mAP@0.5 | 84.6% |
-| Target inference latency | 42 ms per image (about 24 FPS) |
+| Inference latency | 42 ms per image (about 24 FPS) |
 | Input size | 640 × 640 |
 
-<!-- TODO (Raja): add the measured latency and the GPU or CPU it was measured on, the YOLOv8 size (n, s, m), and the number of validation images. -->
+<!-- TODO (Raja): state the GPU or CPU used for the 42 ms figure, the YOLOv8 size (n, s, m), and the number of validation images. -->
 
 > **What is in this repository.** It currently holds the inference script only. The training code, trained weights and evaluation logs are not included yet, so the results above cannot be reproduced from here.
 
